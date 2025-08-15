@@ -1,4 +1,4 @@
-# **Proyecto Integrador de Aprendizaje Automático 1 - Machine Learning**
+# **Proyecto Final - Machine Learning**
 
 ## **Estudiantes**
 
@@ -14,4 +14,4 @@
 
 ## **Universidad del Norte**
 
-## **Agosto 2025**
+## **Julio 2025**
