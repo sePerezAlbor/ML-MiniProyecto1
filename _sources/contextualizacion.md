@@ -1,31 +1,22 @@
-# **Contextualización**
+# **Contextualización**  
 
-## **Contextualización del Proyecto**
+## **Predicción del riesgo de abandono académico en estudiantes universitarios**  
 
-El acceso al crédito es fundamental para el desarrollo económico, permitiendo a individuos y familias gestionar gastos, invertir y responder ante imprevistos. Sin embargo, para las entidades financieras, otorgar créditos implica asumir riesgos, especialmente ante la posibilidad de que un solicitante incurra en morosidad grave. Por ello, la capacidad de predecir el riesgo de impago se vuelve crucial para optimizar la toma de decisiones y mantener la estabilidad financiera.
+Este proyecto forma parte del curso de Machine Learning de la Universidad del Norte y corresponde al Proyecto Integrador 1. Su objetivo principal es desarrollar modelos supervisados de regresión y clasificación utilizando el algoritmo K-Nearest Neighbors (KNN).  
 
-En los últimos años, el aprendizaje automático (Machine Learning) ha tomado un papel central en la mejora de los sistemas de scoring crediticio, facilitando el análisis de grandes conjuntos de datos históricos para identificar patrones de riesgo. Un caso emblemático de este enfoque es la competencia internacional [**Give Me Some Credit**](https://www.kaggle.com/competitions/GiveMeSomeCredit) de Kaggle, cuyo objetivo es desarrollar modelos capaces de predecir la probabilidad de que una persona experimente dificultades financieras graves en los próximos dos años.
+### **Objetivo general**
 
-El conjunto de datos utilizado en este proyecto incluye información detallada sobre variables financieras y de comportamiento crediticio de los solicitantes, tales como:
+Desarrollar un sistema predictivo que permita identificar estudiantes con alto riesgo de abandonar sus estudios universitarios y estimar su rendimiento académico futuro.
 
-- **Utilización de líneas de crédito:** Relación entre el saldo de tarjetas y líneas de crédito personales respecto a los límites de crédito.
-- **Edad del prestatario.**
-- **Historial de morosidad:** Número de veces que el prestatario ha incurrido en retrasos de 30-59, 60-89 o 90 días en los últimos dos años.
-- **Razón deuda-ingreso:** Relación entre pagos mensuales de deudas y el ingreso mensual.
-- **Ingreso mensual reportado.**
-- **Número de créditos y préstamos abiertos.**
-- **Número de préstamos hipotecarios e inmobiliarios.**
-- **Número de dependientes familiares.**
+El proyecto busca:  
 
-En el marco del curso de Machine Learning de la Universidad del Norte, este proyecto tiene como propósito explorar, analizar y modelar el riesgo crediticio utilizando este conjunto de variables, aplicando diferentes enfoques de aprendizaje supervisado para determinar la mejor alternativa predictiva según distintos criterios de evaluación.
+1. **Estimar la probabilidad de abandono académico** de un estudiante mediante un modelo de clasificación binaria.  
+2. **Predecir el índice acumulado esperado** al final del semestre utilizando un modelo de regresión continua.  
 
----
+### **Contexto realista**  
 
-## **Objetivos del Proyecto**
+Una universidad enfrenta el desafío de reducir la deserción estudiantil, especialmente en estudiantes de primer año. Para ello, se propone anticipar el riesgo de abandono académico mediante el análisis de datos históricos de cohortes pasadas. Estos datos incluyen información sobre rendimiento académico, características socioeconómicas y hábitos de estudio.  
 
-- Realizar un análisis exploratorio de datos (EDA) para identificar patrones, tendencias y posibles anomalías en las variables financieras disponibles.
-- Evaluar la calidad de los datos, detectando valores atípicos, datos faltantes o inconsistentes que puedan influir en el desempeño de los modelos.
-- Aplicar, ajustar y comparar diferentes [modelos] de Machine Learning para la predicción del riesgo de morosidad grave.
-- Analizar y seleccionar las [métricas] de evaluación más pertinentes para medir el desempeño de los modelos en el contexto crediticio.
-- Visualizar e interpretar los resultados obtenidos, proporcionando insumos que permitan mejorar la toma de decisiones en escenarios reales de riesgo crediticio.
-- Reflexionar sobre las limitaciones, implicaciones y posibles aplicaciones prácticas de los modelos desarrollados en la gestión del riesgo financiero.
+El desarrollo de este proyecto permitirá implementar acciones preventivas basadas en predicciones confiables, contribuyendo al éxito académico de los estudiantes y a la mejora de los índices de retención universitaria.  
+
+Para más detalles sobre el proyecto, consulta el siguiente enlace: [Proyecto Integrador de Aprendizaje Automático](https://lihkir.github.io/MachineLearning/knn_model.html#proyecto-integrador-de-aprendizaje-automatico).

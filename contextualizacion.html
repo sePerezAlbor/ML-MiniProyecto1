@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Contextualización &#8212; Proyecto final Machine Learning</title>
+    <title>Contextualización &#8212; My sample book</title>
   
   
   
@@ -60,8 +60,8 @@
     <script>DOCUMENTATION_OPTIONS.pagename = 'contextualizacion';</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="Análisis Exploratorio de Datos (EDA)" href="EDA.html" />
-    <link rel="prev" title="Proyecto Final - Machine Learning" href="intro.html" />
+    <link rel="next" title="Análisis Exploratorio de Datos" href="notebook.html" />
+    <link rel="prev" title="Proyecto Integrador de Aprendizaje Automático 1 - Machine Learning" href="intro.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
   </head>
@@ -153,8 +153,8 @@
       
     
     
-    <img src="_static/logo.png" class="logo__image only-light" alt="Proyecto final Machine Learning - Home"/>
-    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="Proyecto final Machine Learning - Home"/>`);</script>
+    <img src="_static/logo.png" class="logo__image only-light" alt="My sample book - Home"/>
+    <script>document.write(`<img src="_static/logo.png" class="logo__image only-dark" alt="My sample book - Home"/>`);</script>
   
   
 </a></div>
@@ -175,13 +175,15 @@
         <ul class="nav bd-sidenav bd-sidenav__home-link">
             <li class="toctree-l1">
                 <a class="reference internal" href="intro.html">
-                    Proyecto Final - Machine Learning
+                    Proyecto Integrador de Aprendizaje Automático 1 - Machine Learning
                 </a>
             </li>
         </ul>
         <ul class="current nav bd-sidenav">
 <li class="toctree-l1 current active"><a class="current reference internal" href="#"><strong>Contextualización</strong></a></li>
-<li class="toctree-l1"><a class="reference internal" href="EDA.html"><strong>Análisis Exploratorio de Datos (EDA)</strong></a></li>
+<li class="toctree-l1"><a class="reference internal" href="notebook.html"><strong>Análisis Exploratorio de Datos</strong></a></li>
+
+
 </ul>
 
     </div>
@@ -236,7 +238,7 @@
       
       
       
-      <li><a href="https://github.com/sePerezAlbor/ProyectoFinal_MachineLearning" target="_blank"
+      <li><a href="https://github.com/executablebooks/jupyter-book" target="_blank"
    class="btn btn-sm btn-source-repository-button dropdown-item"
    title="Source repository"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -253,7 +255,7 @@
       
       
       
-      <li><a href="https://github.com/sePerezAlbor/ProyectoFinal_MachineLearning/issues/new?title=Issue%20on%20page%20%2Fcontextualizacion.html&body=Your%20issue%20content%20here." target="_blank"
+      <li><a href="https://github.com/executablebooks/jupyter-book/issues/new?title=Issue%20on%20page%20%2Fcontextualizacion.html&body=Your%20issue%20content%20here." target="_blank"
    class="btn btn-sm btn-source-issues-button dropdown-item"
    title="Open an issue"
    data-bs-placement="left" data-bs-toggle="tooltip"
@@ -377,8 +379,11 @@ document.write(`
             </div>
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#contextualizacion-del-proyecto"><strong>Contextualización del Proyecto</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#objetivos-del-proyecto"><strong>Objetivos del Proyecto</strong></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prediccion-del-riesgo-de-abandono-academico-en-estudiantes-universitarios"><strong>Predicción del riesgo de abandono académico en estudiantes universitarios</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#objetivo-general"><strong>Objetivo general</strong></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#contexto-realista"><strong>Contexto realista</strong></a></li>
+</ul>
+</li>
 </ul>
             </nav>
         </div>
@@ -392,34 +397,24 @@ document.write(`
                   
   <section class="tex2jax_ignore mathjax_ignore" id="contextualizacion">
 <h1><strong>Contextualización</strong><a class="headerlink" href="#contextualizacion" title="Link to this heading">#</a></h1>
-<section id="contextualizacion-del-proyecto">
-<h2><strong>Contextualización del Proyecto</strong><a class="headerlink" href="#contextualizacion-del-proyecto" title="Link to this heading">#</a></h2>
-<p>El acceso al crédito es fundamental para el desarrollo económico, permitiendo a individuos y familias gestionar gastos, invertir y responder ante imprevistos. Sin embargo, para las entidades financieras, otorgar créditos implica asumir riesgos, especialmente ante la posibilidad de que un solicitante incurra en morosidad grave. Por ello, la capacidad de predecir el riesgo de impago se vuelve crucial para optimizar la toma de decisiones y mantener la estabilidad financiera.</p>
-<p>En los últimos años, el aprendizaje automático (Machine Learning) ha tomado un papel central en la mejora de los sistemas de scoring crediticio, facilitando el análisis de grandes conjuntos de datos históricos para identificar patrones de riesgo. Un caso emblemático de este enfoque es la competencia internacional <a class="reference external" href="https://www.kaggle.com/competitions/GiveMeSomeCredit"><strong>Give Me Some Credit</strong></a> de Kaggle, cuyo objetivo es desarrollar modelos capaces de predecir la probabilidad de que una persona experimente dificultades financieras graves en los próximos dos años.</p>
-<p>El conjunto de datos utilizado en este proyecto incluye información detallada sobre variables financieras y de comportamiento crediticio de los solicitantes, tales como:</p>
-<ul class="simple">
-<li><p><strong>Utilización de líneas de crédito:</strong> Relación entre el saldo de tarjetas y líneas de crédito personales respecto a los límites de crédito.</p></li>
-<li><p><strong>Edad del prestatario.</strong></p></li>
-<li><p><strong>Historial de morosidad:</strong> Número de veces que el prestatario ha incurrido en retrasos de 30-59, 60-89 o 90 días en los últimos dos años.</p></li>
-<li><p><strong>Razón deuda-ingreso:</strong> Relación entre pagos mensuales de deudas y el ingreso mensual.</p></li>
-<li><p><strong>Ingreso mensual reportado.</strong></p></li>
-<li><p><strong>Número de créditos y préstamos abiertos.</strong></p></li>
-<li><p><strong>Número de préstamos hipotecarios e inmobiliarios.</strong></p></li>
-<li><p><strong>Número de dependientes familiares.</strong></p></li>
-</ul>
-<p>En el marco del curso de Machine Learning de la Universidad del Norte, este proyecto tiene como propósito explorar, analizar y modelar el riesgo crediticio utilizando este conjunto de variables, aplicando diferentes enfoques de aprendizaje supervisado para determinar la mejor alternativa predictiva según distintos criterios de evaluación.</p>
+<section id="prediccion-del-riesgo-de-abandono-academico-en-estudiantes-universitarios">
+<h2><strong>Predicción del riesgo de abandono académico en estudiantes universitarios</strong><a class="headerlink" href="#prediccion-del-riesgo-de-abandono-academico-en-estudiantes-universitarios" title="Link to this heading">#</a></h2>
+<p>Este proyecto forma parte del curso de Machine Learning de la Universidad del Norte y corresponde al Proyecto Integrador 1. Su objetivo principal es desarrollar modelos supervisados de regresión y clasificación utilizando el algoritmo K-Nearest Neighbors (KNN).</p>
+<section id="objetivo-general">
+<h3><strong>Objetivo general</strong><a class="headerlink" href="#objetivo-general" title="Link to this heading">#</a></h3>
+<p>Desarrollar un sistema predictivo que permita identificar estudiantes con alto riesgo de abandonar sus estudios universitarios y estimar su rendimiento académico futuro.</p>
+<p>El proyecto busca:</p>
+<ol class="arabic simple">
+<li><p><strong>Estimar la probabilidad de abandono académico</strong> de un estudiante mediante un modelo de clasificación binaria.</p></li>
+<li><p><strong>Predecir el índice acumulado esperado</strong> al final del semestre utilizando un modelo de regresión continua.</p></li>
+</ol>
 </section>
-<hr class="docutils" />
-<section id="objetivos-del-proyecto">
-<h2><strong>Objetivos del Proyecto</strong><a class="headerlink" href="#objetivos-del-proyecto" title="Link to this heading">#</a></h2>
-<ul class="simple">
-<li><p>Realizar un análisis exploratorio de datos (EDA) para identificar patrones, tendencias y posibles anomalías en las variables financieras disponibles.</p></li>
-<li><p>Evaluar la calidad de los datos, detectando valores atípicos, datos faltantes o inconsistentes que puedan influir en el desempeño de los modelos.</p></li>
-<li><p>Aplicar, ajustar y comparar diferentes [modelos] de Machine Learning para la predicción del riesgo de morosidad grave.</p></li>
-<li><p>Analizar y seleccionar las [métricas] de evaluación más pertinentes para medir el desempeño de los modelos en el contexto crediticio.</p></li>
-<li><p>Visualizar e interpretar los resultados obtenidos, proporcionando insumos que permitan mejorar la toma de decisiones en escenarios reales de riesgo crediticio.</p></li>
-<li><p>Reflexionar sobre las limitaciones, implicaciones y posibles aplicaciones prácticas de los modelos desarrollados en la gestión del riesgo financiero.</p></li>
-</ul>
+<section id="contexto-realista">
+<h3><strong>Contexto realista</strong><a class="headerlink" href="#contexto-realista" title="Link to this heading">#</a></h3>
+<p>Una universidad enfrenta el desafío de reducir la deserción estudiantil, especialmente en estudiantes de primer año. Para ello, se propone anticipar el riesgo de abandono académico mediante el análisis de datos históricos de cohortes pasadas. Estos datos incluyen información sobre rendimiento académico, características socioeconómicas y hábitos de estudio.</p>
+<p>El desarrollo de este proyecto permitirá implementar acciones preventivas basadas en predicciones confiables, contribuyendo al éxito académico de los estudiantes y a la mejora de los índices de retención universitaria.</p>
+<p>Para más detalles sobre el proyecto, consulta el siguiente enlace: <a class="reference external" href="https://lihkir.github.io/MachineLearning/knn_model.html#proyecto-integrador-de-aprendizaje-automatico">Proyecto Integrador de Aprendizaje Automático</a>.</p>
+</section>
 </section>
 </section>
 
@@ -459,15 +454,15 @@ document.write(`
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title"><strong>Proyecto Final - Machine Learning</strong></p>
+        <p class="prev-next-title"><strong>Proyecto Integrador de Aprendizaje Automático 1 - Machine Learning</strong></p>
       </div>
     </a>
     <a class="right-next"
-       href="EDA.html"
+       href="notebook.html"
        title="next page">
       <div class="prev-next-info">
         <p class="prev-next-subtitle">next</p>
-        <p class="prev-next-title"><strong>Análisis Exploratorio de Datos (EDA)</strong></p>
+        <p class="prev-next-title"><strong>Análisis Exploratorio de Datos</strong></p>
       </div>
       <i class="fa-solid fa-angle-right"></i>
     </a>
@@ -487,8 +482,11 @@ document.write(`
   </div>
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#contextualizacion-del-proyecto"><strong>Contextualización del Proyecto</strong></a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#objetivos-del-proyecto"><strong>Objetivos del Proyecto</strong></a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#prediccion-del-riesgo-de-abandono-academico-en-estudiantes-universitarios"><strong>Predicción del riesgo de abandono académico en estudiantes universitarios</strong></a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#objetivo-general"><strong>Objetivo general</strong></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#contexto-realista"><strong>Contexto realista</strong></a></li>
+</ul>
+</li>
 </ul>
   </nav></div>
 
@@ -503,7 +501,7 @@ document.write(`
   <div class="footer-item">
     
 <p class="component-author">
-By Tres
+By The Jupyter Book Community
 </p>
 
   </div>
